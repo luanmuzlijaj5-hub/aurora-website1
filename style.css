@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+}
+
+body{
+    font-family:'Press Start 2P', cursive;
+    background:linear-gradient(180deg,#ffdce8,#fff7fb);
+    overflow:hidden;
+}
+
+.page{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:absolute;
+    inset:0;
+}
+
+.hidden{
+    display:none !important;
+}
+
+h1{
+    color:#ff5c96;
+    margin-bottom:20px;
+    font-size:38px;
+}
+
+h2{
+    color:#444;
+    margin-bottom:35px;
+    font-size:18px;
+    line-height:1.7;
+}
+
+#flower{
+    width:180px;
+    margin-bottom:40px;
+    animation:bounce 2s infinite;
+    pointer-events:none;
+    user-select:none;
+}
+
+.buttons{
+    display:flex;
+    gap:30px;
+    z-index:100;
+}
+
+button{
+    font-family:'Press Start 2P', cursive;
+    padding:16px 35px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:14px;
+    position:relative;
+    z-index:999;
+}
+
+#yes1,
+#yes2{
+    background:#9effa2;
+}
+
+#no1,
+#no2{
+    background:#ff9999;
+}
+
+#continueBtn{
+    margin-top:35px;
+    background:#ffe178;
+}
+
+#planBtn{
+    background:#9fd8ff;
+}
+
+#surpriseBtn{
+    background:#ffc8eb;
+}
+
+.letter{
+    width:750px;
+    max-width:90%;
+    max-height:80vh;
+    overflow:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.letter p{
+    font-family:Georgia, serif;
+    font-size:20px;
+    line-height:1.8;
+    white-space:pre-line;
+    text-align:left;
+}
+
+@keyframes bounce{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+@media(max-width:700px){
+
+.buttons{
+    flex-direction:column;
+}
+
+button{
+    width:220px;
+}
+
+h1{
+    font-size:28px;
+}
+
+h2{
+    font-size:14px;
+}
+
+#flower{
+    width:140px;
+}
+
+.letter{
+    padding:25px;
+}
+
+.letter p{
+    font-size:17px;
+}
+
+}
